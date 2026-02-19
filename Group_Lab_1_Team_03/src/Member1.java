@@ -7,6 +7,7 @@
  *
  * @author fredtriest
  */
+//Member 1 - Fred Triest
 public class Member1 {
     public static void main(String[] args) {
         System.out.println("Hello from Fred Triest!");
